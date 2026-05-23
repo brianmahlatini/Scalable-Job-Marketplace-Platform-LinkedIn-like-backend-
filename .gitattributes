@@ -1,0 +1,7 @@
+# Keep GitHub language stats focused on source code.
+backend/target/** linguist-generated=true
+frontend/dist/** linguist-generated=true
+frontend/node_modules/** linguist-generated=true
+docs/images/** linguist-documentation=true
+docs/screenshots/** linguist-documentation=true
+
